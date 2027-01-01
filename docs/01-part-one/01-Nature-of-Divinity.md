@@ -105,7 +105,7 @@
         >
         > * **Isaiah 30:21** — And whether you turn to the right or to the left, your ears will hear this command behind you: “This is the way. Walk in it.”
     
-    B. Ministers are but God's ushers, while He is the principal Schoolmaster (Deuteronomy 4:4; Isaiah 54:13). All who learn this art are called disciples and scholars of God.
+    B. Ministers are but God's ushers, but He is the principal Schoolmaster (Deuteronomy 4:4; Isaiah 54:13). All who learn this art are called disciples and scholars of God. Isa. 54.13. and it is better to be his Scholars, then teachers of others. Every nation would have their Religion, but none had the true till God taught it.
 
    > **Scripture Proofs:**
         >
