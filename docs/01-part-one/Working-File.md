@@ -70,36 +70,36 @@
 
    B. Hence the will is the subject of faith, as of Divinity in general, because it respects God in the promise, and the good in Him that passes knowledge (Romans 10:10). Faith must apply the promise; it is not seeing food that gives life:
         
-         i. It is a confidence.
+   i. It is a confidence.
         
-         ii. Unbelief is distrust and departing (Hebrews 3:12).
+   ii. Unbelief is distrust and departing (Hebrews 3:12).
             
    > **Scripture Proofs:**
             >
             > * **Romans 10:10** — For with your heart you believe and are justified, and with your mouth you confess and are saved.
             > * **Hebrews 3:12** — See to it, brothers, that none of you has a wicked heart of unbelief that turns away from the living God.
 
-      iii. It embraces the promise (Hebrews 11:12–13).
+   iii. It embraces the promise (Hebrews 11:12–13).
             
    > **Scripture Proofs:**
             >
             > * **Hebrews 11:12–13** — And so from one man, and he as good as dead, came descendants as numerous as the stars in the sky... All these people died in faith, without having received the things they were promised. However, they saw them and welcomed them from afar...
 
-      iv. God dwells in the heart by faith (Ephesians 3:17).
+   iv. God dwells in the heart by faith (Ephesians 3:17).
             
    > **Scripture Proofs:**
             >
             > * **Ephesians 3:17** — so that Christ may dwell in your hearts through faith. Then you, being rooted and grounded in love,
 
-      v. It looks at goodness in the promise.
+   v. It looks at goodness in the promise.
     
     C. It is not in the understanding and a mere assent, as the Papists and Familists say. This discovers the falseness of other kinds of faith, that they are not saving:
         
-        i. **Historical Faith:** Because that is only a general assent to the truth that is in the Word, and is in devils.
+   i. **Historical Faith:** Because that is only a general assent to the truth that is in the Word, and is in devils.
         
-        ii. **Temporary Faith:** Is a trusting in some other object, as wealth, etc.; at least the end of it is to please men, etc., but not to please God and live well.
+   ii. **Temporary Faith:** Is a trusting in some other object, as wealth, etc.; at least the end of it is to please men, etc., but not to please God and live well.
         
-        iii. **Miraculous Faith:** Is not a trusting in God for life, but for working of some miracle (Matthew 7:22). Going for pardon and ease is not true faith; that always trades for life (Galatians 2:19–20).
+   iii. **Miraculous Faith:** Is not a trusting in God for life, but for working of some miracle (Matthew 7:22). Going for pardon and ease is not true faith; that always trades for life (Galatians 2:19–20).
             
    > **Scripture Proofs:**
             >
