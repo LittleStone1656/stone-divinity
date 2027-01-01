@@ -68,6 +68,7 @@
    > **Scripture Proofs:**
     >
     > * **2 Timothy 3:12** — Indeed, all who desire to live godly lives in Christ Jesus will be persecuted,
+   >  * 
     > * **1 Timothy 6:3** — If anyone teaches another doctrine and disagrees with the sound words of our Lord Jesus Christ and with godly teaching,
 
 ## Q2. Why is Divinity called a Doctrine?
@@ -89,12 +90,14 @@
    > **Scripture Proofs:**
         >
         > * **Hebrews 5:12** — Although by this time you ought to be teachers, you need someone to reteach you the basic principles of God's word...
+   >      * 
         > * **Hebrews 6:1** — Therefore let us leave the elementary teachings about Christ and go on to maturity... 
 
 3. **Proposition 2:** It is a mysterious art, a great mystery (1 Timothy 3:16); those that have it cannot discover the mystery of it to those that are strangers from it (Revelation 2:17).
   > **Scripture Proofs:**
     >
     > * **1 Timothy 3:16** — By common confession, the mystery of godliness is great: He appeared in the flesh...
+>     * 
     > * **Revelation 2:17** — He who has an ear, let him hear what the Spirit says to the churches. To the one who overcomes, I will give the hidden manna...
 
 4. **Proposition 3:** Hence none can learn the mystery of this art, but only those that are taught of God:
@@ -110,4 +113,5 @@
    > **Scripture Proofs:**
         >
         > * **Deuteronomy 4:4** — But you who held fast to the LORD your God are alive to this day, every one of you.
+   >      * 
         > * **Isaiah 54:13** — Then all your sons will be taught by the LORD, and great will be their prosperity.
