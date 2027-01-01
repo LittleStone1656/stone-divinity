@@ -183,7 +183,9 @@
         > * **Psalm 73:25** — Whom have I in heaven but You? And on earth I desire no one besides You.
 
    C. **Reason 3:** Because no other faculty is the proper subject of this art:
+        
         i. **Not Reason:** The object of that is truth, and it is one thing to see the rule, and another to do it. The devils know much. Again, that has another rule, namely, Logic; a man may reason well for a corrupt end, and so break the rule of Divinity.
+        
         ii. **Not the Affections or Body:** They are common to man and beast. If the hand should kill a man, as an instrument used and forced by another man, the man sins not. It is the will in the eye, tongue, hand, foot, etc., that pleases or displeases God. To conclude: all things are for man, the body for the soul, the understanding for the will, and the will for God.
 
 **4. Proposition 4:** The will must will the will of God—that is:
