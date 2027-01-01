@@ -1,0 +1,12 @@
+site_name: A Whole Body of Divinity
+site_description: Modernized edition of Samuel Stone's 17th-century systematic theology.
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: brown
+    accent: amber
+  features:
+    - navigation.sections
+    - search.suggest
+    - search.highlight
