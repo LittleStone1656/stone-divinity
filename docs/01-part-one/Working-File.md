@@ -16,8 +16,12 @@
     > * **Ephesians 4:16** — From Him the whole body, fitted and held together by every supporting ligament, grows and builds itself up in love through the work of each individual part.
 
 3. **Proposition 2:** The good will of God is the rule of living well:
-    A. By the will of God we are not to understand the essential will, or the faculty of willing which we attribute to God, but His preceptive will—that is, those shining beams of His wisdom, consisting of those royal edicts and statutes proceeding from the First Being, and prescribed to the creatures (or beings from the first) for the attainment of their end.
-    B. This rule is called the "good will of God" (Romans 12:2) because it is the most special art, and the end of the others, they being handmaids to it. Therefore, it directly guides the reasonable creature to the attainment of the best and chiefest good, and so is most profitable and pleasant. The Hebrew word טוֹב *Tobh* is used to express the goodness of this rule (Deuteronomy 10:13; Micah 6:8): it makes most for us of all, and is the rule of bonity and goodness. Only those that have this art are good men, and we enjoy goodness by no other rules; others have no goodness in them.
+
+
+   A. By the will of God we are not to understand the essential will, or the faculty of willing which we attribute to God, but His preceptive will—that is, those shining beams of His wisdom, consisting of those royal edicts and statutes proceeding from the First Being, and prescribed to the creatures (or beings from the first) for the attainment of their end.
+
+
+   B. This rule is called the "good will of God" (Romans 12:2) because it is the most special art, and the end of the others, they being handmaids to it. Therefore, it directly guides the reasonable creature to the attainment of the best and chiefest good, and so is most profitable and pleasant. The Hebrew word טוֹב *Tobh* is used to express the goodness of this rule (Deuteronomy 10:13; Micah 6:8): it makes most for us of all, and is the rule of bonity and goodness. Only those that have this art are good men, and we enjoy goodness by no other rules; others have no goodness in them.
 
 
    > **Scripture Proofs:**
