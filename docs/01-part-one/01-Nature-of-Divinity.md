@@ -99,7 +99,7 @@
 
 4. **Proposition 3:** Hence none can learn the mystery of this art, but only those that are taught of God:
 
-    A. The principles of this divine art are obliterated in man, and now God only is able to teach this art to religious men (Isaiah 30:21).
+    A.  Hence none can learn the mystery of this art, but only those that are taught of God: A man brings most Principles of other arts into the World with him, and they may be perfected by observation, Experience, etc:  But the Principles of this Divine art are obliterated and blotted out; and now God only is able to teach this art. It is not the art of learned men but religious men; these God discovers these secret mysteries unto: As the first Edition, so the second Edition and Renovation of it is also from him; (Isaiah 30:21).
 
     > **Scripture Proofs:**
         >
