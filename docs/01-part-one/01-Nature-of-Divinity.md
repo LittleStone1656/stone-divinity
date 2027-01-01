@@ -188,13 +188,14 @@
 
 **4. Proposition 4:** The will must will the will of God—that is:
     
-    A. Own it, suit with it, approve it, and consent to it, as most suitable for itself (Romans 12:2).
+   A. Own it, suit with it, approve it, and consent to it, as most suitable for itself (Romans 12:2).
 
 
    > **Scripture Proofs:**
         >
         > * **Romans 12:2** — ...Then you will be able to test and approve what is the good, pleasing, and perfect will of God.
-    B. Choose it (Psalm 1:6; 119:30; Isaiah 56:4).
+
+   B. Choose it (Psalm 1:6; 119:30; Isaiah 56:4).
 
 
    > **Scripture Proofs:**
