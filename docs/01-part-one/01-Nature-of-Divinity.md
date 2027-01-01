@@ -20,7 +20,7 @@
         >
         > * **Matthew 19:17** — “Why do you ask Me about what is good?” Jesus replied. “There is only One who is good. If you want to enter life, keep the commandments.”
 
-2. **Proposition 2:** Man is directly and nextly to serve to this end:
+2. **2. Proposition 2:** Man is directly and nextly to serve to this end:
 
 
     A. Man cannot be for any inferior end, nor for himself, but for something better than himself, for the end is better than that which serves to it (Matthew 6:25).
@@ -43,9 +43,9 @@
         > * **Isaiah 43:7** — everyone called by My name and created for My glory, whom I have indeed formed and made.”
         > * **Isaiah 43:21** — The people I formed for Myself will declare My praise.
 
-4. **Proposition 3:** Man is to be guided to this end by some art or rule. If we acknowledge man and God, we must acknowledge that there is a rule to guide man to God: without this, man can never attain his end; well-working is the answering the rule, and holding correspondence to it in our acting and working: there is no well-working without a rule.
+3. **3. Proposition 3:** Man is to be guided to this end by some art or rule. If we acknowledge man and God, we must acknowledge that there is a rule to guide man to God: without this, man can never attain his end; well-working is the answering the rule, and holding correspondence to it in our acting and working: there is no well-working without a rule.
 
-5. **Proposition 4:** This rule is Divinity:
+4. **4. Proposition 4:** This rule is Divinity:
 
 
     A. Other inferior arts are called Humanity, because they serve man; this is called Divinity because it guides to God as the last end, and to the service of Himself (Revelation 1:1). John is called the Divine Θεολογος (*Theologos*); he was so called by way of eminence; but every Christian is a divine theological man, and lives a theological life.
@@ -62,7 +62,7 @@
         >
         > * **1 Peter 4:11** — If anyone speaks, he should speak as one conveying the words of God. If anyone serves, he should serve with the strength God provides, so that in all things God may be glorified through Jesus Christ, to whom be the glory and the power forever and ever. Amen.
 
-7. **Proposition 5:** Divinity is a doctrine of living well. It teaches us to live a good life, to live godly (2 Timothy 3:12). It is called a doctrine according to godliness (1 Timothy 6:3), and godliness, and a good life, and living well, are all one. It is said to be a doctrine according to godliness (it may be) because the doctrine answers the idea or platform of living well, which has been in the mind of God from all eternity.
+5. **5. Proposition 5:** Divinity is a doctrine of living well. It teaches us to live a good life, to live godly (2 Timothy 3:12). It is called a doctrine according to godliness (1 Timothy 6:3), and godliness, and a good life, and living well, are all one. It is said to be a doctrine according to godliness (it may be) because the doctrine answers the idea or platform of living well, which has been in the mind of God from all eternity.
 
 
    > **Scripture Proofs:**
