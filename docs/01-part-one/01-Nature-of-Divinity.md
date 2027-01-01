@@ -156,7 +156,7 @@
             > * **Exodus 15:26** — ...If you will listen carefully to the voice of the LORD your God, and do what is right in His eyes...
             > * **Matthew 25:21** — His master replied, ‘Well done, good and faithful servant!...’
 
-     ii. **His Perfect Will Τελέιον (*Teleion*):** It is called the perfect will of God (Romans 12:2) because the practice of the rule comprehends a most entire and whole complete happiness, in all the parts and degrees of it; there is no want.
+   ii. **His Perfect Will Τελέιον (*Teleion*):** It is called the perfect will of God (Romans 12:2) because the practice of the rule comprehends a most entire and whole complete happiness, in all the parts and degrees of it; there is no want.
 
 
     > **Scripture Proofs:**
