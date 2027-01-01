@@ -80,6 +80,8 @@
 > * **Hebrews 6:1** — Therefore let us leave the elementary teachings about Christ and go on to maturity...
  
 1. **Proposition 1:** Divinity is an art by itself:
+
+
     A. That is the general kind and common nature of it: as Logic is an art of reasoning well, Grammar, etc., so Divinity is an art of living well. It consists of a body of divine and truest principles, from whence all other truths are derived, and those derived truths are true so far forth as they agree with these principles and fundamentals.
     B. They are called first principles and foundations (Στοιχεια *Stoicheia*, elements; Θεμὲλιον *Themelion*, a foundation or ground) (Hebrews 5:12; 6:1). All other divine truths depend upon these, built upon them as a house upon its foundation.
    > **Scripture Proofs:**
@@ -94,6 +96,7 @@
     > * **Revelation 2:17** — He who has an ear, let him hear what the Spirit says to the churches. To the one who overcomes, I will give the hidden manna...
 
 4. **Proposition 3:** Hence none can learn the mystery of this art, but only those that are taught of God:
+
     A. The principles of this divine art are obliterated in man, and now God only is able to teach this art to religious men (Isaiah 30:21).
 
     > **Scripture Proofs:**
