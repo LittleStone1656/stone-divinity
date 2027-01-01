@@ -129,7 +129,7 @@
     >
     > * **Ephesians 4:16** — From Him the whole body, fitted and held together by every supporting ligament, grows and builds itself up in love through the work of each individual part.
 
-3. **Proposition 2:** The good will of God is the rule of living well:
+2. **Proposition 2:** The good will of God is the rule of living well:
 
 
    A. By the will of God we are not to understand the essential will, or the faculty of willing which we attribute to God, but His preceptive will—that is, those shining beams of His wisdom, consisting of those royal edicts and statutes proceeding from the First Being, and prescribed to the creatures (or beings from the first) for the attainment of their end.
@@ -163,7 +163,7 @@
             >
             > * **Romans 12:2** — ...Then you will be able to test and approve what is the good, pleasing, and perfect will of God.
 
-5. **Proposition 3:** The will is the principal subject of the rule, upon which it falls immediately, and the whole man at the second hand. It is the rule of willing well:
+3. **Proposition 3:** The will is the principal subject of the rule, upon which it falls immediately, and the whole man at the second hand. It is the rule of willing well:
 
 
    A. **Reason 1:** Because this is the noblest faculty, and the proper acts of it are most high and noble. This is the most sovereign faculty, that has the casting voice (Deuteronomy 30:15) and is the first mover that applies the rest to their operations (Proverbs 4:23). Hence God desires this, because He knows that if He has this, He has all the rest at command (Deuteronomy 5:29; Proverbs 23:26).
