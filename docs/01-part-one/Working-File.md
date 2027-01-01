@@ -93,7 +93,7 @@
 
    v. It looks at goodness in the promise.
     
-    C. It is not in the understanding and a mere assent, as the Papists and Familists say. This discovers the falseness of other kinds of faith, that they are not saving:
+C. It is not in the understanding and a mere assent, as the Papists and Familists say. This discovers the falseness of other kinds of faith, that they are not saving:
         
    i. **Historical Faith:** Because that is only a general assent to the truth that is in the Word, and is in devils.
         
