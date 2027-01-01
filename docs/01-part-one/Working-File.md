@@ -16,9 +16,15 @@
     > * **Titus 3:9** — But avoid foolish controversies, genealogies, arguments, and quarrels about the Law, because these things are pointless and worthless.
 
    A. **Reason 1:** These are most essential to the whole art, and distinct one from the other:
-        i. **They are essential:** They are members which are causes to the whole, and essential to it, as the soul and body to man. It is not entire without these: if the eye or ear be hurt, the man is hurt; so if you wrong either of these parts, you wrong Divinity.
-        ii. **They are next akin to the whole:** They are the two most general parts, the two generals next the King. Whole Divinity says unto Faith and Observance, "Take me, and divide me between you."
-        iii. **They are most opposite and contrary to one another:** The one cannot be the other (Romans 3:27–28; Galatians 3:10–11; Romans 10:5). Being most distinct in their own natures, they are at greatest distance; any other parts will agree more together, as obedience and prayer agree in Observance.
+
+
+   i. **They are essential:** They are members which are causes to the whole, and essential to it, as the soul and body to man. It is not entire without these: if the eye or ear be hurt, the man is hurt; so if you wrong either of these parts, you wrong Divinity.
+
+
+   ii. **They are next akin to the whole:** They are the two most general parts, the two generals next the King. Whole Divinity says unto Faith and Observance, "Take me, and divide me between you."
+
+
+   iii. **They are most opposite and contrary to one another:** The one cannot be the other (Romans 3:27–28; Galatians 3:10–11; Romans 10:5). Being most distinct in their own natures, they are at greatest distance; any other parts will agree more together, as obedience and prayer agree in Observance.
 
 
    > **Scripture Proofs:**
@@ -37,7 +43,7 @@
             * Because this art guides the acts of the will.
             * Both fall under one part of Divinity.
 
-2. **2. Proposition 2:** Faith is the first part, because a man must first have the principle of life before he can perform the actions of life flowing from thence (see Paul's Epistles, etc.).
+3. **2. Proposition 2:** Faith is the first part, because a man must first have the principle of life before he can perform the actions of life flowing from thence (see Paul's Epistles, etc.).
     A. The fountain is before the stream; the sun is filled with light before it shines.
     B. The nature and existence of faith is in vocation, but the rule and use here. Speech, as it arises from its principles, belongs to natural philosophy; the rule and use of it to grammar. The rules of faith are used and run through the whole first part of Divinity, but the nature of it, as it is made up of its causes, belongs to vocation.
 
