@@ -129,6 +129,7 @@
     >
     > * **Ephesians 4:16** — From Him the whole body, fitted and held together by every supporting ligament, grows and builds itself up in love through the work of each individual part.
 
+
 2. **Proposition 2:** The good will of God is the rule of living well:
 
 
@@ -163,6 +164,7 @@
             >
             > * **Romans 12:2** — ...Then you will be able to test and approve what is the good, pleasing, and perfect will of God.
 
+
 3. **Proposition 3:** The will is the principal subject of the rule, upon which it falls immediately, and the whole man at the second hand. It is the rule of willing well:
 
 
@@ -187,7 +189,8 @@
         i. **Not Reason:** The object of that is truth, and it is one thing to see the rule, and another to do it. The devils know much. Again, that has another rule, namely, Logic; a man may reason well for a corrupt end, and so break the rule of Divinity.
         ii. **Not the Affections or Body:** They are common to man and beast. If the hand should kill a man, as an instrument used and forced by another man, the man sins not. It is the will in the eye, tongue, hand, foot, etc., that pleases or displeases God. To conclude: all things are for man, the body for the soul, the understanding for the will, and the will for God.
 
-6. **Proposition 4:** The will must will the will of God—that is:
+
+4. **Proposition 4:** The will must will the will of God—that is:
     A. Own it, suit with it, approve it, and consent to it, as most suitable for itself (Romans 12:2).
 
 
