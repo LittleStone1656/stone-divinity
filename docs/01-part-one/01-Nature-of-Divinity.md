@@ -267,11 +267,11 @@
             * Because this art guides the acts of the will.
             * Both fall under one part of Divinity.
 
-3. **2. Proposition 2:** Faith is the first part, because a man must first have the principle of life before he can perform the actions of life flowing from thence (see Paul's Epistles, etc.).
+2. **2. Proposition 2:** Faith is the first part, because a man must first have the principle of life before he can perform the actions of life flowing from thence (see Paul's Epistles, etc.).
     A. The fountain is before the stream; the sun is filled with light before it shines.
     B. The nature and existence of faith is in vocation, but the rule and use here. Speech, as it arises from its principles, belongs to natural philosophy; the rule and use of it to grammar. The rules of faith are used and run through the whole first part of Divinity, but the nature of it, as it is made up of its causes, belongs to vocation.
 
-4. **3. Proposition 3:** It is a confidence grounded upon knowledge:
+3. **3. Proposition 3:** It is a confidence grounded upon knowledge:
     A. This is the general nature of it, wherein it agrees with prudent human faith, and with that faith required in the First Commandment.
     B. Knowledge is necessary because the faithful are God's disciples and witnesses, and must try all things and know whom they trust. Hence it is not enough to believe as the church believes, because the understanding must discern those truths that are to be believed, and assent thereto by reason of divine testimony (John 3:33; Hebrews 11:11).
 
